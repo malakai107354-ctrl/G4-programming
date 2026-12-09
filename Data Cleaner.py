@@ -15,18 +15,16 @@ Strings = []
 
 
 for i in range(len(raw_data)):
-     #Booleans.append(raw_data[i])
-     #Numbers.append(raw_data[i])
-     #Strings.append(raw_data[i])
 
-     if type(raw_data [i]) == bool:  # returns True
-         raw_data[i] = "True"
-x=25
-print(type(x)) #prints
+    if isinstance(raw_data[i],bool): # returns true if raw_data[i] is a boolean
+        Booleans.append(raw_data[i])
 
-isinstance("data, data_type")
-# Check a single built-in type
-isinstance(42, int)          # True
-isinstance("hello", int)     # False
-if isinstance(raw_data[i],bool): # returns true if raw_data[i] is a boolean
+    if isinstance(raw_data[i], int):  # returns true if raw_data[i] is a boolean
+        Numbers.append(raw_data[i])
 
+    if isinstance(raw_data[i], str):  # returns true if raw_data[i] is a boolean
+        Strings.append(raw_data[i])
+
+print(Booleans)
+print(Numbers)
+print(Strings)
