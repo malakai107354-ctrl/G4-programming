@@ -22,5 +22,4 @@ for i in range(len(Grid)):
 
 for i in range(len(Grid)):
     for j in range(len(Grid[i])):
-        print(Grid[i] [j] , end=" ")
-    print()
+        print()
