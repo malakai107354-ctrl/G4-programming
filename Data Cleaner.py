@@ -19,12 +19,15 @@ for i in range(len(raw_data)):
     if isinstance(raw_data[i],bool): # returns true if raw_data[i] is a boolean
         Booleans.append(raw_data[i])
 
-    if isinstance(raw_data[i], int):  # returns true if raw_data[i] is a boolean
-        Numbers.append(raw_data[i])
+    elif isinstance(raw_data[i], int):  # returns true if raw_data[i] is a boolean
+        Numbers.append(float(raw_data[i]))
 
-    if isinstance(raw_data[i], str):  # returns true if raw_data[i] is a boolean
+    elif isinstance(raw_data[i], str):  # returns true if raw_data[i] is a boolean
         Strings.append(raw_data[i])
 
 print(Booleans)
 print(Numbers)
 print(Strings)
+
+
+
